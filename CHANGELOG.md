@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.10.7](https://github.com/archoleat/reglib/compare/v1.10.6...v1.10.7) (2026-12-01)
+
+### Documentation
+
+* explain Node regression test entry points ([22b97a6](https://github.com/archoleat/reglib/commit/22b97a6b65690016e8b6579c3baccb019d75389e))
+
 ## [1.10.6](https://github.com/archoleat/reglib/compare/v1.10.5...v1.10.6) (2026-11-09)
 
 ### Bug Fixes
