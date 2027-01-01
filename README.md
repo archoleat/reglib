@@ -13,7 +13,6 @@
 ## Table of Contents
 
 - [Installation](#installation)
-- [Runtime](#runtime)
 - [List of Regex](#list-of-regex)
 - [Contributing](#contributing)
 - [License](#license)
@@ -28,13 +27,6 @@ bun i @archoleat/reglib
 ```
 
 Use `bun i -D @archoleat/reglib` when only development tools import it.
-
-## Runtime
-
-The package is an ES module with no runtime dependencies and can be imported
-in Node.js or a browser bundle. The consuming JavaScript engine must support
-Unicode regular expressions and lookbehind assertions. Bun is used for
-repository tooling, not required by the published module.
 
 ## List of Regex
 
